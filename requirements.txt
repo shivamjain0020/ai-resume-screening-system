@@ -1,0 +1,9 @@
+gradio
+pandas
+scikit-learn
+nltk
+PyPDF2
+reportlab
+plotly
+numpy
+matplotlib
